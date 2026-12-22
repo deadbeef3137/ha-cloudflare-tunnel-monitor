@@ -1,0 +1,22 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "data": {
+                    "account_id": "Konto-ID",
+                    "api_key": "API-Token",
+                    "metrics_url": "URL für Messwerte (optional)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung zum Dienst nicht möglich. Prüfe dein API-Token und deine Internetverbindung.",
+            "cannot_connect_metrics": "Verbindung zum Endpunkt für Messwerte nicht möglich. Prüfe, ob die URL von Home Assistant aus erreichbar ist.",
+            "invalid_auth": "Authentifizierung fehlgeschlagen. Prüfe deine Zugangsdaten.",
+            "unknown": "Unbekannter Fehler. Prüfe die Protokolle."
+        },
+        "abort": {
+            "single_instance_allowed": "Diese Integration kann nur einmal eingerichtet werden."
+        }
+    }
+}
